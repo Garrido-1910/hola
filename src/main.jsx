@@ -1,6 +1,6 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import './styles.css';
+import './scene.css';
 
 const flowers = [
   { id: 'back-left', className: 'flower--back-left', size: 'small', delay: '-2.2s', label: 'Girasol del fondo izquierdo' },
