@@ -195,6 +195,10 @@ body {
 .flower--back-right { right: 18%; bottom: 13%; }
 .flower--front-left { bottom: 6%; left: 29%; }
 .flower--front-right { right: 28%; bottom: 7%; }
+.flower--far-left { bottom: 10%; left: 5%; }
+.flower--far-right { right: 4%; bottom: 12%; }
+.flower--inner-left { bottom: 16%; left: 40%; }
+.flower--inner-right { right: 39%; bottom: 17%; }
 .flower--hero {
   bottom: 11%;
   left: 50%;
@@ -358,6 +362,10 @@ body {
   .flower--back-right { right: 9%; bottom: 14%; }
   .flower--front-left { bottom: 6%; left: 21%; }
   .flower--front-right { right: 19%; bottom: 7%; }
+  .flower--far-left { bottom: 10%; left: 1%; }
+  .flower--far-right { right: 1%; bottom: 12%; }
+  .flower--inner-left { bottom: 17%; left: 37%; }
+  .flower--inner-right { right: 36%; bottom: 18%; }
   .flower__stem { width: 8px; }
   .leaf { width: 35px; height: 19px; }
   .flower__disk { border-width: 2px; box-shadow: 0 0 0 3px #efbd49, 0 0 0 6px rgba(255, 226, 128, .4), 0 6px 9px rgba(80, 48, 18, .24); }
@@ -370,6 +378,10 @@ body {
   .flower--back-right { right: 7%; }
   .flower--front-left { left: 18%; }
   .flower--front-right { right: 16%; }
+  .flower--far-left { left: 0; }
+  .flower--far-right { right: 0; }
+  .flower--inner-left { left: 35%; }
+  .flower--inner-right { right: 34%; }
 }
 
 @media (prefers-reduced-motion: reduce) {

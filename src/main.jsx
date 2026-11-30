@@ -7,6 +7,10 @@ const flowers = [
   { id: 'back-right', className: 'flower--back-right', size: 'small', delay: '-1.1s', label: 'Girasol del fondo derecho' },
   { id: 'front-left', className: 'flower--front-left', size: 'medium', delay: '-3s', label: 'Girasol delantero izquierdo' },
   { id: 'front-right', className: 'flower--front-right', size: 'medium', delay: '-.5s', label: 'Girasol delantero derecho' },
+  { id: 'far-left', className: 'flower--far-left', size: 'small', delay: '-4.2s', label: 'Girasol pequeño a la izquierda' },
+  { id: 'far-right', className: 'flower--far-right', size: 'small', delay: '-2.6s', label: 'Girasol pequeño a la derecha' },
+  { id: 'inner-left', className: 'flower--inner-left', size: 'small', delay: '-1.4s', label: 'Girasol detrás a la izquierda' },
+  { id: 'inner-right', className: 'flower--inner-right', size: 'small', delay: '-3.6s', label: 'Girasol detrás a la derecha' },
   { id: 'hero', className: 'flower--hero', size: 'large', delay: '-1.7s', label: 'Girasol central' },
 ];
 
