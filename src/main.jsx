@@ -32,7 +32,7 @@ function App() {
       <div className="sun" aria-hidden="true" />
       <div className="cloud cloud--one" aria-hidden="true" /><div className="cloud cloud--two" aria-hidden="true" />
       <header className="intro">
-        <h1><em>Para ti.</em></h1>
+        <h1><em>Para ti.</em><span className="heart" aria-hidden="true" /></h1>
       </header>
       <section className="garden" aria-label="Jardín de girasoles animados">
         <div className="horizon" aria-hidden="true" />
